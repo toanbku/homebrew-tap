@@ -1,9 +1,9 @@
 cask "fmess" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.43"
-  sha256 arm:   "5b6f8ec922b85e7ceb4900441710656c98763e5fe7d4d16142db848f4b1b7aa7",
-         intel: "f2ea1cbcad3c7c1c7333cfbff24c9364c322b135b3a76636025701552557e7e5"
+  version "0.1.44"
+  sha256 arm:   "aa7b3531ade496a20fa7007ffa558255ebcc20d3216402954e33d3e7362bafed",
+         intel: "edec0a05cbb64b05ebd6dd5980c59bbc508b124fc33e979fa27517f2193c51bc"
 
   url "https://github.com/toanbku/fmess/releases/download/v#{version}/fMess_#{version}_#{arch}.dmg"
   name "fMess"
